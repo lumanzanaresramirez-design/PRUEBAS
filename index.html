@@ -60,7 +60,7 @@
         .logo-link {
             display: inline-block;
             background-color: #ffffff;
-            padding: 12px 24px;
+            padding: 14px 28px;
             border-radius: 8px;
             text-decoration: none;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -71,8 +71,8 @@
             box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
             opacity: 1;
         }
-        .logo-link img {
-            max-height: 75px;
+        .logo-link svg {
+            height: 60px;
             width: auto;
             display: block;
         }
@@ -90,8 +90,28 @@
         <p>Este proyecto trata sobre el aprendizaje de herramientas informáticas en el <strong>Máster de Dirección Turística</strong> de la <strong>Universidad de Cádiz</strong>.</p>
         
         <div class="logo-footer">
-            <a href="https://posgrado.uca.es/master/direccion-turistica/" target="_blank" rel="noopener noreferrer" class="logo-link" title="Ir a la web del Máster en Dirección Turística de la UCA">
-                <img src="https://www.uca.es/wp-content/uploads/2017/06/logo-uca.png" alt="Logo Universidad de Cádiz (UCA)">
+            <a href="https://ccsociales.uca.es/master/master-universitario-en-direccion-turistica/" target="_blank" rel="noopener noreferrer" class="logo-link" title="Ir a la web del Máster Universitario en Dirección Turística - UCA">
+                <!-- Logotipo vectorial incrustado (SVG) de la Universidad de Cádiz para que nunca falle la carga -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-label="Universidad de Cádiz">
+                    <!-- Emblema heráldico estilizado UCA -->
+                    <g fill="#004b87">
+                        <path d="M12 12 h36 v26 c0 14 -18 22 -18 22 s-18 -8 -18 -22 z" fill="none" stroke="#004b87" stroke-width="3.2"/>
+                        <path d="M18 18 h24 v18 c0 9 -12 15 -12 15 s-12 -6 -12 -15 z" fill="#004b87" opacity="0.12"/>
+                        <!-- Columnas de Hércules / Motivo institucional -->
+                        <rect x="21" y="21" width="3.5" height="20" rx="1"/>
+                        <rect x="35.5" y="21" width="3.5" height="20" rx="1"/>
+                        <path d="M19 20 h7.5 M33.5 20 h7.5 M19 41.5 h7.5 M33.5 41.5 h7.5" stroke="#004b87" stroke-width="2"/>
+                        <circle cx="30" cy="31" r="3.5" fill="#c8102e"/>
+                        <!-- Corona superior -->
+                        <path d="M16 10 l4 -4 l5 4 l5 -5 l5 5 l5 -4 l4 4 z" fill="#004b87"/>
+                    </g>
+                    <!-- Tipografía institucional Universidad de Cádiz -->
+                    <text x="64" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#004b87" letter-spacing="0.3">Universidad</text>
+                    <text x="64" y="57" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#004b87" letter-spacing="0.3">de <tspan font-weight="bold">Cádiz</tspan></text>
+                    <!-- Acrónimo UCA -->
+                    <line x1="215" y1="16" x2="215" y2="58" stroke="#c8102e" stroke-width="2.5"/>
+                    <text x="230" y="48" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" fill="#004b87" letter-spacing="1.5">UCA</text>
+                </svg>
             </a>
         </div>
     </div>
