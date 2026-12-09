@@ -51,6 +51,31 @@
             line-height: 1.6;
             font-size: 1.1em;
         }
+        .logo-footer {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.25);
+            text-align: center;
+        }
+        .logo-link {
+            display: inline-block;
+            background-color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        .logo-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+            opacity: 1;
+        }
+        .logo-link img {
+            max-height: 75px;
+            width: auto;
+            display: block;
+        }
     </style>
 </head>
 <body>
@@ -63,6 +88,12 @@
         </div>
         <h2>Descripción</h2>
         <p>Este proyecto trata sobre el aprendizaje de herramientas informáticas en el <strong>Máster de Dirección Turística</strong> de la <strong>Universidad de Cádiz</strong>.</p>
+        
+        <div class="logo-footer">
+            <a href="https://posgrado.uca.es/master/direccion-turistica/" target="_blank" rel="noopener noreferrer" class="logo-link" title="Ir a la web del Máster en Dirección Turística de la UCA">
+                <img src="https://www.uca.es/wp-content/uploads/2017/06/logo-uca.png" alt="Logo Universidad de Cádiz (UCA)">
+            </a>
+        </div>
     </div>
 </body>
 </html>
