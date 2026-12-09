@@ -6,6 +6,5 @@
 
 ## Descripción
 
-Este proyecto trata sobre el Aprendizaje de Herramientas Informáticas en el **Máster de Dirección Turística** de la **Universidad de Cádiz**.
-
+Este proyecto trata sobre el Aprendizaje de Herramientas Informáticas en el **Máster de Dirección Turística** de la **Universidad de Cádiz**. 
 Campus: Jerez de la Frontera
